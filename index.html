@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hollow Knight RPG</title>
+  <style>
+    body {
+      background-color: #1a1a1a;
+      color: #ffffff;
+      font-family: sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+    h1 { color: #8fcbff; font-size: 20px; }
+  </style>
+</head>
+<body>
+  <h1>Hollow Knight RPG</h1>
+  <p>Интерфейс загружается...</p>
+  
+  <!-- Подключаем ваш общий модуль -->
+  <script type="module" src="shared.js"></script>
+  <script type="module">
+    // Простой тест, чтобы убедиться, что SDK загрузился
+    import { OBR } from "./shared.js";
+    OBR.onReady(() => {
+      console.log("Owlbear Rodeo SDK успешно загружен!");
+    });
+  </script>
+</body>
+</html>
