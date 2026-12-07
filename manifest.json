@@ -1,0 +1,16 @@
+{
+  "name": "Hollow Knight RPG (ru)",
+  "version": "0.1.0",
+  "manifest_version": 1,
+  "description": "Бросатель пулов к6 и листы жуков с полосками Сердца, Выносливости, Души и Припасов для Hollow Knight RPG.",
+  "author": "HK RPG table",
+  "icon": "/icon.svg",
+  "background_url": "/background.html",
+  "action": {
+    "title": "Hollow Knight RPG",
+    "icon": "/icon.svg",
+    "popover": "/index.html",
+    "width": 420,
+    "height": 660
+  }
+}
